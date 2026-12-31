@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/widget_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp">
+
+    <com.minimal.daydots.DayDotsView
+        android:id="@+id/preview_dots_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/add_widget_button"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:background="@drawable/button_pill"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:stateListAnimator="@null"
+        android:text="@string/add_widget_button"
+        android:textAllCaps="false"
+        android:textColor="@color/ui_button_text"
+        android:textSize="14sp" />
+
+</LinearLayout>

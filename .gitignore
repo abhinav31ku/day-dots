@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+app/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets & signing keys (NEVER commit these)
+keystore.properties
+*.jks
+*.keystore
+*.idsig
+
+# Generated APKs (keep the curated release APK tracked)
+*.apk
+!releases/DayDots.apk
+*.aab
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
