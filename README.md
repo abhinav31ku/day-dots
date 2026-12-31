@@ -49,7 +49,7 @@ No text. No year or date. No counters. No percentages. No borders. No shadows. N
 
 ## Download & Install on Your Phone
 
-Download the pre-built, signed APK directly from [`releases/DayDots.apk`](releases/DayDots.apk).
+Download the pre-built, signed APK directly from [`releases/DayDots.apk`](releases/DayDots.apk)..
 
 ### Easiest ways to get it on your phone
 1. **Direct download from GitHub:** Open this repository on your phone's browser → tap `releases/DayDots.apk` → tap **Download raw file**.
