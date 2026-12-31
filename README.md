@@ -71,6 +71,14 @@ Once placed, you do not need to keep the app open.
 
 ---
 
+## Architecture
+
+<p align="center">
+  <img src="assets/architecture.jpg" alt="Day Dots architecture diagram" width="700" />
+</p>
+
+---
+
 ## Project Structure
 
 ```text
@@ -92,7 +100,7 @@ Once placed, you do not need to keep the app open.
 │           ├── mipmap-anydpi-v26/          # Adaptive monochromatic launcher icon
 │           ├── values/ & values-v27/       # Monochrome colors, strings & styles
 │           └── xml/day_dots_widget_info.xml
-├── assets/                            # Preview screenshots used in this README
+├── assets/                            # Preview screenshots & architecture diagram
 ├── gradle/wrapper/gradle-wrapper.properties
 ├── releases/DayDots.apk               # Signed, installable APK (v2.0.0)
 ├── scripts/build-apk.ps1              # Optional Windows SDK CLI build helper
